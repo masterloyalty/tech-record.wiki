@@ -17,7 +17,7 @@ Add the follow content to the file xstartup
 8. Recreate vncserver process `vncserver -depth 24 -geometry 1024x768`, and you can use vnc to connect to the vncserver.  
 9. You can also make vncserver daemons followed by references.
 
-After base GUI desktop installed, you need to add some tools:
+After base GUI desktop installed, you need to add some tools:  
 [[Install urxvt]]
 
 References:  
