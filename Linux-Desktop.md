@@ -15,7 +15,10 @@ Add the follow content to the file xstartup
 6. Make $HOME/.vnc/xstartup executeable: `chmoe +x ~/.vnc/xstartup`  
 7. Generate ~/.Xresources: `touch ~/.Xresources`  
 8. Recreate vncserver process `vncserver -depth 24 -geometry 1024x768`, and you can use vnc to connect to the vncserver.  
-9. You can also make vncserver daemons followed by references
+9. You can also make vncserver daemons followed by references.
+
+After base GUI desktop installed, you need to add some tools:
+[[Install urxvt]]
 
 References:  
 [[How to Install and Configure VNC on Ubuntu 14.04 | https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-vnc-on-ubuntu-14-04]]  
