@@ -1,5 +1,7 @@
 I found the best desktop in linux is wmaker, which is a little old but useful. With it, your system can be very light weight but with GUI. You can do all the things in it as in other modern GUIs(Gnome, KDE, eth.) and keep your system clean and save many resources. Then I'll introduce how to build such a system.
 
+# Remote Wmaker With VNC  
+
 Suppose the target system is ubuntu 14.04, I'll do the following steps:  
 1. Install the base system without GUI; Install ssh server and open 22 port.   
 2. Install wmaker and tightvncserver: `sudo apt-get install wmaker tightvncserver`  
@@ -24,3 +26,11 @@ References:
 [[How to Install and Configure VNC on Ubuntu 14.04 | https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-vnc-on-ubuntu-14-04]]  
 [[How to Install and Configure VNC on Ubuntu 16.04 | https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-vnc-on-ubuntu-16-04]]
 
+# Native WMaker with WDM XORG
+I want to use clean system, so I wont install gdm, xdm or kdm. I'll use xorg and wdm  
+First install xorg: `sudo apt-get install wmaker xserver-xorg xfonts-base xdb-data`  
+Then: `sudo apt-get install wdm`  
+At last, you can input `startx` to start wmaker.  
+
+References:  
+[[WindowMaker clone de l'interface de NeXT Step basé sur GNUStep | https://doc.ubuntu-fr.org/windowmaker]]
