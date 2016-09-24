@@ -88,5 +88,5 @@ Linux default fonts is ugly. I searched many articles and found the best method 
 `   </match> `  
 `</fontconfig>`  
 
-References:
+References:  
 [[能够让Ubuntu完全显示文泉驿微米黑字体的字体配置文件 | http://bachue.is-programmer.com/posts/21850.html]]
