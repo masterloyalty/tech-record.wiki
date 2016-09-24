@@ -34,3 +34,59 @@ At last, you can input `startx` to start wmaker.
 
 References:  
 [[WindowMaker clone de l'interface de NeXT Step basé sur GNUStep | https://doc.ubuntu-fr.org/windowmaker]]
+
+# Fonts
+Linux default fonts is ugly. I searched many articles and found the best method at last：  
+1. Modify /etc/fonts/conf.d/50-user.conf. Switch `deprecated="no"` for ~/.fonts.conf  
+2. Create .fonts.conf at user's home directory and add the following content to it:  
+`<fontconfig>`  
+`   <match target="pattern">`  
+`      <test qual="any" name="family">`  
+`         <string>serif</string>`  
+`      </test>`  
+`      <edit name="family" mode="prepend" binding="strong">`  
+`         <string>Ubuntu</string>`  
+`         <string>WenQuanYi Micro Hei</string>`  
+`         <string>AR PL UMing CN</string>`  
+`         <string>AR PL ShanHeiSun Uni</string>`  
+`         <string>Bitstream Vera Serif</string>`  
+`         <string>DejaVu Serif</string>`  
+`         <string>AR PL UKai CN</string>`  
+`         <string>AR PL ZenKai Uni</string>`  
+`      </edit>`  
+`   </match> `  
+`   <match target="pattern">`  
+`      <test qual="any" name="family">`  
+`         <string>sans-serif</string>`  
+`      </test>`  
+`      <edit name="family" mode="prepend" binding="strong">`  
+`         <string>Ubuntu</string>`  
+`         <string>WenQuanYi Micro Hei</string>`  
+`         <string>Bitstream Vera Sans</string>`  
+`         <string>DejaVu Sans</string>`  
+`         <string>WenQuanYi Zen Hei</string>`  
+`         <string>AR PL UMing CN</string>`  
+`         <string>AR PL ShanHeiSun Uni</string>`  
+`         <string>AR PL UKai CN</string>`  
+`         <string>AR PL ZenKai Uni</string>`  
+`      </edit>`  
+`   </match> `  
+`   <match target="pattern">`  
+`      <test qual="any" name="family">`  
+`         <string>monospace</string>`  
+`      </test>`  
+`      <edit name="family" mode="prepend" binding="strong">`  
+`         <string>WenQuanYi Micro Hei Mono</string>`  
+`         <string>Bitstream Vera Sans Mono</string>`  
+`         <string>DejaVu Sans Mono</string>`  
+`         <string>WenQuanYi Zen Hei</string>`  
+`         <string>AR PL UMing CN</string>`  
+`         <string>AR PL ShanHeiSun Uni</string>`  
+`         <string>AR PL UKai CN</string>`  
+`         <string>AR PL ZenKai Uni</string>`  
+`      </edit>`  
+`   </match> `  
+`</fontconfig>`  
+
+References:
+[[能够让Ubuntu完全显示文泉驿微米黑字体的字体配置文件 | http://bachue.is-programmer.com/posts/21850.html]]
